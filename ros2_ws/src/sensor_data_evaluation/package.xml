@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>sensor_data_evaluation</name>
+  <version>0.0.1</version>
+  <description>Publisher/Subscriber ROS2 en Python pour données de capteurs (température, humidité, pression)</description>
+
+  <maintainer email="you@example.com">Your Name</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- Obligatoire pour les packages Python -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- Dépendances principales -->
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+
+  <!-- Pour les fichiers launch -->
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+
+  <!-- Balise recommandée pour ROS2 Humble -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

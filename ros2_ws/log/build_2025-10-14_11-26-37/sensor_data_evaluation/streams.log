@@ -1,0 +1,29 @@
+[0.440s] Invoking command in '/home/azanmasso/ros2_ws/build/sensor_data_evaluation': PYTHONPATH=/home/azanmasso/ros2_ws/build/sensor_data_evaluation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/azanmasso/ros2_ws/install/sensor_data_evaluation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/azanmasso/ros2_ws/build/sensor_data_evaluation/build --no-deps symlink_data
+[0.602s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[0.602s]   warnings.warn(
+[0.624s] running develop
+[0.734s] running egg_info
+[0.734s] creating sensor_data_evaluation.egg-info
+[0.735s] writing sensor_data_evaluation.egg-info/PKG-INFO
+[0.735s] writing dependency_links to sensor_data_evaluation.egg-info/dependency_links.txt
+[0.735s] writing entry points to sensor_data_evaluation.egg-info/entry_points.txt
+[0.735s] writing requirements to sensor_data_evaluation.egg-info/requires.txt
+[0.735s] writing top-level names to sensor_data_evaluation.egg-info/top_level.txt
+[0.735s] writing manifest file 'sensor_data_evaluation.egg-info/SOURCES.txt'
+[0.736s] reading manifest file 'sensor_data_evaluation.egg-info/SOURCES.txt'
+[0.737s] writing manifest file 'sensor_data_evaluation.egg-info/SOURCES.txt'
+[0.738s] running build_ext
+[0.738s] Creating /home/azanmasso/ros2_ws/install/sensor_data_evaluation/lib/python3.10/site-packages/sensor-data-evaluation.egg-link (link to .)
+[0.739s] Installing sensor_publisher script to /home/azanmasso/ros2_ws/install/sensor_data_evaluation/lib/sensor_data_evaluation
+[0.739s] Installing sensor_subscriber script to /home/azanmasso/ros2_ws/install/sensor_data_evaluation/lib/sensor_data_evaluation
+[0.739s] 
+[0.739s] Installed /home/azanmasso/ros2_ws/build/sensor_data_evaluation
+[0.739s] running symlink_data
+[0.740s] creating /home/azanmasso/ros2_ws/install/sensor_data_evaluation/share/ament_index
+[0.740s] creating /home/azanmasso/ros2_ws/install/sensor_data_evaluation/share/ament_index/resource_index
+[0.740s] creating /home/azanmasso/ros2_ws/install/sensor_data_evaluation/share/ament_index/resource_index/packages
+[0.740s] symbolically linking /home/azanmasso/ros2_ws/build/sensor_data_evaluation/resource/sensor_data_evaluation -> /home/azanmasso/ros2_ws/install/sensor_data_evaluation/share/ament_index/resource_index/packages
+[0.740s] symbolically linking /home/azanmasso/ros2_ws/build/sensor_data_evaluation/package.xml -> /home/azanmasso/ros2_ws/install/sensor_data_evaluation/share/sensor_data_evaluation
+[0.740s] creating /home/azanmasso/ros2_ws/install/sensor_data_evaluation/share/sensor_data_evaluation/launch
+[0.740s] symbolically linking /home/azanmasso/ros2_ws/build/sensor_data_evaluation/launch/sensor_launch.py -> /home/azanmasso/ros2_ws/install/sensor_data_evaluation/share/sensor_data_evaluation/launch
+[0.761s] Invoked command in '/home/azanmasso/ros2_ws/build/sensor_data_evaluation' returned '0': PYTHONPATH=/home/azanmasso/ros2_ws/build/sensor_data_evaluation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/azanmasso/ros2_ws/install/sensor_data_evaluation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/azanmasso/ros2_ws/build/sensor_data_evaluation/build --no-deps symlink_data
